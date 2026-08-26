@@ -1,0 +1,36 @@
+[project]
+name = "chess-ml-model"
+version = "1.0"
+description = "Chess ML Bot"
+authors = [
+    { name="Alex" }
+]
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "torch>=2.2",
+    "python-chess>=1.999",
+    "tqdm>=4.66",
+    "datasets>=4.5.0",
+    "onnxruntime-gpu>=1.20.2",
+    "onnx>=1.19.1",
+]
+
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []
+
+[[tool.uv.index]]
+name = "pytorch-gpu"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-gpu" }

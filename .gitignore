@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+env/
+*.env
+
+#dependency directories
+__pycache__/
+*.egg-info/
+
+# PyTorch model checkpoints
+*.pth
+*.pt
+*.onnx
+
+# Pickle files
+*.pkl
+
+# Games folder (optional, if you generate many PGNs)
+games/
+
+#csv files
+# *.csv
+
+#stockfish model
+stockfish/
+
+#massive tensor data
+processed_data/
+reinforcement_learning/
